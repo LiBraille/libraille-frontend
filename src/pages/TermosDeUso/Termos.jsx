@@ -22,7 +22,7 @@ function Termos() {
       <p>
         Estes Termos de Uso regulam o acesso e a utilização do site e dos
         serviços do LiBraille (“Plataforma”), uma solução de tecnologia
-        assistiva que converte livros e documentos digitais em braille para
+        assistiva que converte ficheiros de texto e documentos digitais em braille para
         leitura tátil em um dispositivo próprio. O LiBraille é um projeto
         acadêmico, desenvolvido por estudantes do curso de Desenvolvimento Web
         com Python do Instituto Proa. Ao usar o site, você declara que leu e
@@ -118,8 +118,8 @@ function Termos() {
           de autores e editoras.
         </li>
         <li>
-          <strong>Seu livro não é guardado pelo site:</strong> o conteúdo
-          convertido e a lista de livros ficam apenas na memória do seu
+          <strong>Seu arquivo de texto não é guardado pelo site:</strong> o conteúdo
+          convertido e a lista de documentos ficam apenas na memória do seu
           navegador, enquanto a página está aberta. Ao recarregar ou fechar a
           página, tudo é descartado. O LiBraille não é um serviço de backup:
           mantenha sempre uma cópia dos seus arquivos originais. Nenhum arquivo anexado é salvo em nosso sistema.{" "}
@@ -128,9 +128,9 @@ function Termos() {
 
       <h2>5. Uso do dispositivo</h2>
       <p>
-        Os livros transferidos ficam armazenados no próprio dispositivo. Para
-        apagar um livro do aparelho, segure o botão físico dele por 10 segundos.
-        O site não apaga livros do dispositivo; a lista exibida na página é
+        Os ficheiros transferidos ficam armazenados no próprio dispositivo. Para
+        apagar um arquivo do aparelho, segure o botão físico dele por 10 segundos.
+        O site não apaga arquivos do dispositivo; a lista exibida na página é
         apenas a da sua sessão.
       </p>
 
