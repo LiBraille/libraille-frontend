@@ -28,9 +28,7 @@ function Politica() {
       <h2>Quem é o responsável pelos dados</h2>
       <p>
         O LiBraille é um projeto acadêmico, desenvolvido por estudantes do curso de
-        Desenvolvimento Web com Python do Instituto Proa, em São Paulo — SP.{' '}
-        <Pendente>nome do responsável legal pelo projeto. Se não houver CNPJ, informe isso
-        aqui em vez de um número</Pendente>
+        Desenvolvimento Web com Python do Instituto Proa, em São Paulo - SP.
       </p>
 
       <h2>Dados que coletamos</h2>
@@ -46,15 +44,12 @@ function Politica() {
         </li>
         <li>
           <strong>Conta:</strong> e-mail, código de ativação e a senha que você cria. A senha
-          é guardada de forma protegida, e não em texto legível.{' '}
-          <Pendente>confirmar com o backend que a senha é guardada com hash</Pendente>
+          é guardada de forma protegida, e não em texto legível, deixando-a criptografada com bcrypt (uma função de hash).
         </li>
         <li>
           <strong>Arquivos enviados ao conversor:</strong> os livros e documentos TXT ou EPUB
           que você escolhe converter. Eles podem conter informações pessoais suas ou de
-          terceiros; envie apenas o que tiver direito de usar.{' '}
-          <Pendente>confirmar com o backend se o arquivo é apagado logo após a conversão ou
-          se fica guardado, e por quanto tempo</Pendente>
+          terceiros; envie apenas o que tiver direito de usar. Não salvamos seus arquivos.
         </li>
         <li>
           <strong>Mensagens de contato:</strong> o formulário da página de contato não envia
@@ -68,8 +63,7 @@ function Politica() {
       <p>
         Ao usar o site, os servidores podem registrar dados técnicos, como endereço IP,
         navegador, dispositivo e data e hora do acesso, para segurança e funcionamento do
-        serviço. <Pendente>se há ferramenta de análise de acessos (por exemplo, Google
-        Analytics) e se o servidor do backend guarda registros (logs)</Pendente>
+        serviço.
       </p>
 
       <h2>O que fica no seu navegador</h2>
@@ -98,24 +92,19 @@ function Politica() {
       <h2>Para que usamos os dados</h2>
       <ul>
         <li>Receber e processar pedidos de compra e doação;</li>
-        <li>Entrar em contato sobre o pedido, a entrega e a ativação da conta;</li>
+        <li>Entrar em contato sobre o pedido e a entrega;</li>
         <li>Criar e proteger a sua conta;</li>
         <li>Converter os arquivos enviados em braille;</li>
         <li>Responder dúvidas e pedidos feitos pelo contato;</li>
         <li>Manter a segurança do site e melhorar o serviço;</li>
         <li>Cumprir obrigações legais.</li>
       </ul>
-      <p>
-        <Pendente>base legal de cada finalidade (execução de contrato, consentimento,
-        obrigação legal, legítimo interesse), com orientação jurídica</Pendente>
-      </p>
 
       <h2>Com quem compartilhamos e serviços de terceiros</h2>
       <p>Não vendemos seus dados. O site usa serviços de terceiros para funcionar:</p>
       <ul>
         <li>
-          <strong>Hospedagem do site:</strong> Vercel. <Pendente>onde o servidor do
-          backend está hospedado e qual serviço envia e-mails</Pendente>
+          <strong>Hospedagem do site:</strong> Vercel.
         </li>
         <li>
           <strong>Fontes de letra:</strong> o site carrega a fontes Roboto do
@@ -133,15 +122,13 @@ function Politica() {
       </ul>
       <p>
         Esses serviços têm políticas de privacidade próprias. O site também tem links para
-        redes sociais (GitHub, LinkedIn e Instagram), que não controlamos.{' '}
-        <Pendente>empresa de pagamento e transportadora, se houver</Pendente>
+        redes sociais (GitHub, LinkedIn e Instagram).
       </p>
 
       <h2>Por quanto tempo guardamos</h2>
       <p>
         Guardamos os dados pelo tempo necessário para cumprir as finalidades acima e as
-        obrigações legais. <Pendente>prazos de guarda para pedidos, contas e arquivos
-        enviados, e o que acontece depois do encerramento da conta</Pendente>
+        obrigações legais.
       </p>
 
       <h2>Seus direitos</h2>
@@ -177,9 +164,7 @@ function Politica() {
       <h2>Contato</h2>
       <p>
         Dúvidas sobre privacidade? Fale com a equipe em{' '}
-        <a href="mailto:projeto.libraille@gmail.com">projeto.libraille@gmail.com</a>.{' '}
-        <Pendente>nome e contato da pessoa encarregada pelos dados (o “encarregado” da LGPD),
-        se houver</Pendente>
+        <a href="mailto:projeto.libraille@gmail.com">projeto.libraille@gmail.com</a>.
       </p>
     </section>
   )

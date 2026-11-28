@@ -47,7 +47,7 @@ export default function Manual() {
               <strong>Abra o Conversor</strong> no menu do site (ele aparece depois do login).
             </li>
             <li>
-              <strong>Escolha o livro.</strong> Clique em Escolher arquivo (ou arraste o arquivo
+              <strong>Escolha o arquivo.</strong> Clique em Escolher arquivo (ou arraste o arquivo
               para a caixa). Os formatos aceitos são <strong>TXT</strong> e <strong>EPUB</strong>.
             </li>
             <li>
@@ -59,7 +59,7 @@ export default function Manual() {
               Atenção: alguns cabos de carregador só dão energia e não servem para enviar o livro.
             </li>
             <li>
-              <strong>Clique em Transferir</strong> no livro pronto. O site avisa com som e com
+              <strong>Clique em Transferir</strong> no arquivo pronto. O site avisa com som e com
               texto quando a transferência terminar.{' '}
               <Pendente>se o livro novo substitui o que já estava no aparelho</Pendente>
             </li>
