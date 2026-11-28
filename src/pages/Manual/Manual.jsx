@@ -21,23 +21,23 @@ export default function Manual() {
         <header className="manual-header">
           <h1 id="manual-titulo">Manual de <span>uso</span></h1>
           <p className="manual-lead">
-            Aprenda a converter um livro no site e a ler com o dispositivo LiBraille.
+            Aprenda a converter um arquivo no site e a ler com o dispositivo LiBraille.
           </p>
 
           {/* Índice: ajuda quem usa leitor de tela a pular direto para a parte que quer */}
           <nav aria-label="Neste manual">
             <ul className="manual-index" role="list">
-              <li><a href="#converter">Converter e enviar o livro</a></li>
+              <li><a href="#converter">Converter e enviar o arquivo</a></li>
               <li><a href="#dispositivo">Conhecendo o dispositivo</a></li>
               <li><a href="#botoes">Os três botões</a></li>
               <li><a href="#modos">Modos de leitura</a></li>
-              <li><a href="#apagar">Apagar o livro do dispositivo</a></li>
+              <li><a href="#apagar">Apagar o arquivo do dispositivo</a></li>
             </ul>
           </nav>
         </header>
 
         <section id="converter" aria-labelledby="converter-titulo">
-          <h2 id="converter-titulo">1. Converter e enviar o livro</h2>
+          <h2 id="converter-titulo">1. Converter e enviar o arquivo</h2>
           <ol className="manual-steps" role="list">
             <li>
               <strong>Use o Chrome ou o Edge, no computador.</strong> A transferência por cabo
@@ -56,7 +56,7 @@ export default function Manual() {
             </li>
             <li>
               <strong>Conecte o dispositivo ao computador com um cabo USB-C que transmita dados.</strong>{' '}
-              Atenção: alguns cabos de carregador só dão energia e não servem para enviar o livro.
+              Atenção: alguns cabos de carregador só dão energia e não servem para enviar o arquivo.
             </li>
             <li>
               <strong>Clique em Transferir</strong> no arquivo pronto. O site avisa com som e com
@@ -65,8 +65,8 @@ export default function Manual() {
             </li>
           </ol>
           <p className="manual-note">
-            Atenção: a lista de livros do Conversor vale só para a sessão. Se você recarregar ou
-            sair da página, a lista é apagada. Isso não apaga o livro que já foi transferido
+            Atenção: a lista de arquivo do Conversor vale só para a sessão. Se você recarregar ou
+            sair da página, a lista é apagada. Isso não apaga o arquivo que já foi transferido
             para o dispositivo.
           </p>
         </section>
@@ -84,7 +84,7 @@ export default function Manual() {
           </p>
           <p>
             Na parte baixa da frente, em linha, ficam <strong>três botões</strong>. O aparelho
-            guarda <strong>um livro por vez</strong> e, ao ser ligado, começa{' '}
+            guarda <strong>um arquivo por vez</strong> e, ao ser ligado, começa{' '}
             <strong>pausado</strong>.
           </p>
           <p>
@@ -150,18 +150,18 @@ export default function Manual() {
         </section>
 
         <section id="apagar" aria-labelledby="apagar-titulo">
-          <h2 id="apagar-titulo">5. Apagar o livro do dispositivo</h2>
+          <h2 id="apagar-titulo">5. Apagar o arquivo do dispositivo</h2>
           <p>
-            Para apagar o livro, <strong>mantenha o botão do meio (o liso) pressionado por 10
+            Para apagar o arquivo, <strong>mantenha o botão do meio (o liso) pressionado por 10
             segundos</strong>. Se você soltar antes, nada acontece.
           </p>
           <p>
-            Como o aparelho guarda um livro por vez, isso apaga o livro que estava gravado. Ao
+            Como o aparelho guarda um arquivo por vez, isso apaga o que estava gravado. Ao
             terminar, os pinos sobem e descem, depois de alguns segundos.{' '}
           </p>
           <p className="manual-note">
-            Cuidado: depois de apagar, para ler o livro de novo será preciso converter e
-            transferir outra vez. O site não apaga livros do dispositivo: só o botão físico faz
+            Cuidado: depois de apagar, para ler o arquivo de novo será preciso converter e
+            transferir outra vez. O site não apaga arquivos do dispositivo: só o botão físico faz
             isso.
           </p>
         </section>

@@ -47,7 +47,7 @@ function Politica() {
           é guardada de forma protegida, e não em texto legível, deixando-a criptografada com bcrypt (uma função de hash).
         </li>
         <li>
-          <strong>Arquivos enviados ao conversor:</strong> os livros e documentos TXT ou EPUB
+          <strong>Arquivos enviados ao conversor:</strong> os arquivos e documentos TXT ou EPUB
           que você escolhe converter. Eles podem conter informações pessoais suas ou de
           terceiros; envie apenas o que tiver direito de usar. Não salvamos seus arquivos.
         </li>
@@ -69,7 +69,7 @@ function Politica() {
       <h2>O que fica no seu navegador</h2>
       <ul>
         <li>
-          <strong>Lista de livros do conversor:</strong> os livros convertidos e a lista da
+          <strong>Lista de arquivos do conversor:</strong> os arquivos convertidos e a lista da
           página ficam apenas na memória do navegador, enquanto a página está aberta. Não
           usamos o armazenamento do navegador para isso, e tudo é descartado ao recarregar
           ou fechar a página.
