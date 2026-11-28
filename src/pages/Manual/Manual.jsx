@@ -61,7 +61,7 @@ export default function Manual() {
             <li>
               <strong>Clique em Transferir</strong> no arquivo pronto. O site avisa com som e com
               texto quando a transferência terminar.{' '}
-              <Pendente>se o livro novo substitui o que já estava no aparelho</Pendente>
+              (Caso haja um arquivo no dispositivo, o mesmo será substituido pelo novo.)
             </li>
           </ol>
           <p className="manual-note">
@@ -145,8 +145,7 @@ export default function Manual() {
           </p>
           <p>
             Para ler mais depressa, dê <strong>três cliques rápidos</strong> no botão do meio, que
-            aumentam a velocidade.{' '}
-            <Pendente>quantos níveis de velocidade existem e o que acontece depois do último</Pendente>
+            aumentam a velocidade. Atualmente existem 3 níveis de velocidade de caracteres por minutos (60, 80 e 100). 
           </p>
         </section>
 
