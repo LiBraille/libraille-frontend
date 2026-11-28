@@ -159,7 +159,6 @@ export default function Manual() {
           <p>
             Como o aparelho guarda um livro por vez, isso apaga o livro que estava gravado. Ao
             terminar, os pinos sobem e descem, depois de alguns segundos.{' '}
-            <Pendente>confirmar que o aparelho faz esse movimento dos pinos ao apagar</Pendente>
           </p>
           <p className="manual-note">
             Cuidado: depois de apagar, para ler o livro de novo será preciso converter e
