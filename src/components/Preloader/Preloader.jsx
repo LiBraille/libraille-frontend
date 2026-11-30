@@ -1,65 +1,86 @@
 import { useEffect, useState } from 'react'
 import './preloader.css'
 
+// Pontos Braille (1 a 6) de cada letra para soletrar "libraille"
+const LETRAS_BRAILLE = {
+    l: [1, 2, 3],
+    i: [2, 4],
+    b: [1, 2],
+    r: [1, 2, 3, 5],
+    a: [1],
+    e: [1, 5],
+}
+
 // Ordem visual da grade 2x3: esquerda 1, 2, 3 e direita 4, 5, 6
 const ORDEM_GRADE = [1, 4, 2, 5, 3, 6]
 
-// Combinações de pinos para ir alternando durante o carregamento
-const PADROES_ANIMACAO = [
-    [1],
-    [1, 2],
-    [1, 2, 3],
-    [1, 4],
-    [1, 2, 4, 5],
-    [2, 3, 4],
-    [1, 3, 5],
-    [1, 2, 3, 4, 5, 6],
-]
+const PALAVRA = 'libraille'
+const TEMPO_MINIMO_MS = 5000
+const DURACAO_SAIDA_MS = 500
 
 export default function Preloader() {
     const [visivel, setVisivel] = useState(true)
     const [saindo, setSaindo] = useState(false)
-    const [indicePadrao, setIndicePadrao] = useState(0)
+    const [indiceLetra, setIndiceLetra] = useState(0)
 
-    // Alterna os pinos levantados de tempos em tempos
+    // Passa suavemente pelas letras que formam "libraille"
     useEffect(() => {
         if (!visivel) return
 
         const intervalo = setInterval(() => {
-            setIndicePadrao((atual) => (atual + 1) % PADROES_ANIMACAO.length)
-        }, 280)
+            setIndiceLetra((atual) => (atual + 1) % PALAVRA.length)
+        }, 420)
 
         return () => clearInterval(intervalo)
     }, [visivel])
 
-    // Espera o carregamento da página para iniciar a saída suave
+    // Garante tempo mínimo na tela e aguarda o carregamento completo
     useEffect(() => {
-        const iniciarSaida = () => {
+        let timerMinimo
+        let timerRemover
+        let tempoMinimoCumprido = false
+        let paginaCarregada = document.readyState === 'complete'
+
+        const tentarFechar = () => {
+            if (!tempoMinimoCumprido || !paginaCarregada) return
             setSaindo(true)
-            const timer = setTimeout(() => {
+            timerRemover = setTimeout(() => {
                 setVisivel(false)
-            }, 450)
-            return () => clearTimeout(timer)
+            }, DURACAO_SAIDA_MS)
         }
 
-        if (document.readyState === 'complete') {
-            return iniciarSaida()
+        const aoCarregar = () => {
+            paginaCarregada = true
+            tentarFechar()
         }
 
-        window.addEventListener('load', iniciarSaida, { once: true })
+        timerMinimo = setTimeout(() => {
+            tempoMinimoCumprido = true
+            tentarFechar()
+        }, TEMPO_MINIMO_MS)
 
-        // Garantia caso algum recurso demore demais
-        const fallback = setTimeout(iniciarSaida, 2500)
+        if (!paginaCarregada) {
+            window.addEventListener('load', aoCarregar, { once: true })
+        }
+
+        const fallback = setTimeout(() => {
+            paginaCarregada = true
+            tempoMinimoCumprido = true
+            tentarFechar()
+        }, 3500)
 
         return () => {
-            window.removeEventListener('load', iniciarSaida)
+            clearTimeout(timerMinimo)
+            clearTimeout(timerRemover)
             clearTimeout(fallback)
+            window.removeEventListener('load', aoCarregar)
         }
     }, [])
 
     if (!visivel) return null
 
-    const pinosAtivos = PADROES_ANIMACAO[indicePadrao]
+    const letraAtual = PALAVRA[indiceLetra]
+    const pinosAtivos = LETRAS_BRAILLE[letraAtual] ?? []
 
     return (
         <div
@@ -81,8 +102,10 @@ export default function Preloader() {
                     })}
                 </div>
 
-                <span className="preloader__titulo">LiBraille</span>
-                <span className="preloader__texto">Carregando…</span>
+                <div className="preloader__textos">
+                    <span className="preloader__titulo">LiBraille</span>
+                    <span className="preloader__texto">Carregando...</span>
+                </div>
             </div>
         </div>
     )
