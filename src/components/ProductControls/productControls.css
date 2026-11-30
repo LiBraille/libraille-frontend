@@ -87,6 +87,11 @@
   color: var(--text-subtle);
 }
 
+.controls-note {
+  max-width: 40rem;
+  color: var(--text-main);
+}
+
 @media (max-width: 900px) {
   .controls-list { grid-template-columns: 1fr; max-width: 28rem; }
 }

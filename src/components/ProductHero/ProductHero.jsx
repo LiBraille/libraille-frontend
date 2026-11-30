@@ -1,6 +1,8 @@
 import { FaCartShopping } from 'react-icons/fa6'
 import Reveal from '../Reveal/Reveal'
 import Product from '../../assets/ImageProductDarkMode.png'
+import { PRECO_UNITARIO } from '../../data/produto'
+import { formatarReais } from '../../utils/moeda'
 import './productHero.css'
 
 export default function ProductHero() {
@@ -16,6 +18,9 @@ export default function ProductHero() {
                         O LiBraille é um dispositivo de leitura tátil para pessoas com deficiência
                         visual. Você envia um livro ou documento em TXT ou EPUB pelo nosso site, e o
                         dispositivo forma cada letra em braille, com pinos que sobem sob o seu dedo.
+                    </Reveal>
+                    <Reveal as="p" delay={150} className="product-hero__price">
+                        Por <strong>{formatarReais(PRECO_UNITARIO)}</strong> o dispositivo
                     </Reveal>
 
                     {/* href="#comprar" leva até a seção que tem id="comprar", mais abaixo na página */}

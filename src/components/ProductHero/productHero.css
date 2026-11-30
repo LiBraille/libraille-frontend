@@ -47,6 +47,9 @@
     margin-top: 0.5rem;
 }
 
+.product-hero__price { font-size: 1.1rem; color: var(--text-muted); }
+.product-hero__price strong { font-size: 1.7rem; color: var(--accent-text); }
+
 /* ---------- Imagem ---------- */
 .product-hero__media {
     position: relative;
