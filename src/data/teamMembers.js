@@ -10,10 +10,10 @@ export const members = [
     {
     id: 1,
     nome: 'Evandro Silva',
-    cargo: 'Project Owner | Modelagem de Protótipo | Financeiro',
+    cargo: 'Product Owner | Modelagem de Protótipo | Financeiro',
     foto: evandro,
     stack: ['React', 'JavaScript', 'Python'],
-    descricao: 'Atuei como Project Owner, responsável por definir a visão do projeto, priorizar tarefas e garantir que a equipe esteja alinhada com os objetivos. Também fui responsável pela modelagem e funcionamento do dispositivo, bem como pela gestão financeira do projeto, garantindo que os recursos fossem utilizados de forma eficiente.',
+    descricao: 'Atuei como Product Owner, responsável por definir a visão do projeto, priorizar tarefas e garantir que a equipe esteja alinhada com os objetivos. Também fui responsável pela modelagem e funcionamento do dispositivo, bem como pela gestão financeira do projeto, garantindo que os recursos fossem utilizados de forma eficiente.',
     redesSociais:{
             linkedin: 'https://www.linkedin.com/in/evandro-jsilva/',
             github: 'https://github.com/evandroqzn'
