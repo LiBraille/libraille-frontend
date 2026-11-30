@@ -1,0 +1,149 @@
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    /* Gradiente circular bem sutil e difuso, sem anel marcado */
+    background-color: var(--bg-page);
+    background-image: radial-gradient(
+        circle at 50% 50%,
+        color-mix(in srgb, var(--accent-color) 4%, transparent) 0%,
+        color-mix(in srgb, #5b1a85 3%, transparent) 38%,
+        transparent 75%
+    );
+    font-family: 'Roboto', sans-serif;
+    opacity: 1;
+    transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.5s ease;
+}
+
+.preloader--saindo {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.preloader__conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    text-align: center;
+    animation: preloaderEntrada 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.preloader__celula {
+    display: grid;
+    grid-template-columns: repeat(2, 1.05rem);
+    grid-template-rows: repeat(3, 1.05rem);
+    gap: 0.55rem;
+    padding: 0.95rem 0.85rem;
+    background-color: color-mix(in srgb, var(--bg-surface-2) 75%, transparent);
+    border: 1px solid color-mix(in srgb, var(--border-subtle) 65%, transparent);
+    border-radius: 1rem;
+    box-shadow: 0 12px 32px color-mix(in srgb, var(--shadow-color) 45%, transparent);
+    animation: celulaRespirar 2.8s ease-in-out infinite;
+}
+
+.preloader__pino {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: var(--bg-page);
+    box-shadow: inset 0 1px 3px var(--shadow-color);
+    transform: scale(0.85);
+    opacity: 0.65;
+    transition:
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.32s ease,
+        background 0.32s ease,
+        box-shadow 0.32s ease;
+}
+
+.preloader__pino--ativo {
+    transform: scale(1.04);
+    opacity: 1;
+    background: radial-gradient(circle at 35% 30%, #f3d676 0%, var(--accent-color) 65%, #8a6500 100%);
+    box-shadow: 0 0 10px color-mix(in srgb, var(--accent-color) 45%, transparent);
+}
+
+.preloader__textos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.preloader__titulo {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    line-height: 1.3;
+    color: var(--text-main);
+    opacity: 0.9;
+    animation: textoSuave 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.preloader__texto {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.4;
+    color: var(--text-muted);
+    animation: pulsoLeve 1.8s ease-in-out infinite;
+}
+
+@keyframes preloaderEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes textoSuave {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 0.9;
+        transform: translateY(0);
+    }
+}
+
+@keyframes celulaRespirar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes pulsoLeve {
+    0%, 100% {
+        opacity: 0.55;
+    }
+    50% {
+        opacity: 0.95;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .preloader,
+    .preloader__pino,
+    .preloader__conteudo,
+    .preloader__celula,
+    .preloader__titulo,
+    .preloader__texto {
+        animation: none;
+        transition: none;
+    }
+}

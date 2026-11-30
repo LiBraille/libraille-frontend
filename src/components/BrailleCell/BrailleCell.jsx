@@ -27,6 +27,33 @@ const MASCARA_INICIAL = paraMascara(ALFABETO.l)   // começa mostrando a letra L
 const PALAVRA = 'libraille'
 const INTERVALO_MS = 800
 
+// Gera um clique curto e discreto sem precisar de arquivo de áudio
+function tocarCliquePino(vaiLevantar) {
+    try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext
+        if (!AudioCtx) return
+
+        const ctx = new AudioCtx()
+        const osc = ctx.createOscillator()
+        const ganho = ctx.createGain()
+
+        osc.type = 'triangle'
+        osc.frequency.setValueAtTime(vaiLevantar ? 620 : 420, ctx.currentTime)
+
+        ganho.gain.setValueAtTime(0.08, ctx.currentTime)
+        ganho.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.045)
+
+        osc.connect(ganho)
+        ganho.connect(ctx.destination)
+
+        osc.start()
+        osc.stop(ctx.currentTime + 0.05)
+        osc.onended = () => ctx.close()
+    } catch {
+        // Ignora caso o navegador bloqueie áudio
+    }
+}
+
 export default function BrailleCell({ className = '' }) {
     const [mascara, setMascara] = useState(MASCARA_INICIAL)
     const [tocando, setTocando] = useState(false)
@@ -40,14 +67,17 @@ export default function BrailleCell({ className = '' }) {
     // Limpa o timer se o componente sair da tela
     useEffect(() => () => clearTimeout(timerRef.current), [])
 
-    // Liga ou desliga um ponto (o ^ inverte o bit)
+    // Liga ou desliga um ponto (o ^ inverte o bit) e toca o som de clique
     const alternarPonto = (ponto) => {
         parar()
+        const vaiLevantar = !(mascara & (1 << (ponto - 1)))
+        tocarCliquePino(vaiLevantar)
         setMascara((atual) => atual ^ (1 << (ponto - 1)))
     }
 
     const limpar = () => {
         parar()
+        tocarCliquePino(false)
         setMascara(0)
     }
 
@@ -97,7 +127,9 @@ export default function BrailleCell({ className = '' }) {
                                     aria-label={`Ponto ${ponto}`}
                                     onClick={() => alternarPonto(ponto)}
                                 >
-                                    <span className="braille-dot__pin" aria-hidden="true"></span>
+                                    <span className="braille-dot__pin" aria-hidden="true">
+                                        <span className="braille-dot__num">{ponto}</span>
+                                    </span>
                                 </button>
                             )
                         })}

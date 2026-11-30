@@ -19,6 +19,7 @@ import Footer from './components/Footer/Footer'
 import BackToTop from './components/BackToTop/BackToTop'
 import ScrollToHash from './components/ScrollToHash'
 import RotaProtegida from './components/RotaProtegida/RotaProtegida'
+import Preloader from './components/Preloader/Preloader'
 
 // Layout = moldura comum: navbar em cima, página no meio, rodapé embaixo.
 // O <Outlet /> é o espaço onde a página da rota atual aparece.
@@ -38,32 +39,35 @@ function Layout() {
 
 function App() {
   return (
-    <Router>
-      <ScrollToHash />
-      <Routes>
-        {/* Páginas COM navbar e rodapé */}
-        <Route element={<Layout />}>
-          <Route path="/" element={<Home />} />
-          <Route path="/sobre" element={<About />} />
-          <Route path="/produto" element={<Product />} />
-          <Route path="/contato" element={<Contact />} />
-          <Route path="/termos" element={<Termos />} />
-          <Route path="/privacidade" element={<Privacidade />} />
+    <>
+      <Preloader />
+      <Router>
+        <ScrollToHash />
+        <Routes>
+          {/* Páginas COM navbar e rodapé */}
+          <Route element={<Layout />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/sobre" element={<About />} />
+            <Route path="/produto" element={<Product />} />
+            <Route path="/contato" element={<Contact />} />
+            <Route path="/termos" element={<Termos />} />
+            <Route path="/privacidade" element={<Privacidade />} />
 
-          {/* Só abrem depois do login */}
-          <Route element={<RotaProtegida />}>
-            <Route path="/manual" element={<Manual />} />
-            <Route path="/conversor" element={<Converter />} />
+            {/* Só abrem depois do login */}
+            <Route element={<RotaProtegida />}>
+              <Route path="/manual" element={<Manual />} />
+              <Route path="/conversor" element={<Converter />} />
+            </Route>
+
+            <Route path="*" element={<NotFound />} />
           </Route>
 
-          <Route path="*" element={<NotFound />} />
-        </Route>
-
-        {/* Páginas SEM navbar e rodapé */}
-        <Route path="/login" element={<Auth />} />
-        <Route path="/ativar" element={<Activate />} />
-      </Routes>
-    </Router>
+          {/* Páginas SEM navbar e rodapé */}
+          <Route path="/login" element={<Auth />} />
+          <Route path="/ativar" element={<Activate />} />
+        </Routes>
+      </Router>
+    </>
   )
 }
 

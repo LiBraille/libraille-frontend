@@ -84,7 +84,7 @@ Fonte: **Roboto**, pelo Google Fonts.
 ### Instalação
  
 ```bash
-git clone <url-deste-repositorio>
+git clone https://github.com/LiBraille/libraille-frontend
 cd libraille-frontend
 npm install
 cp .env.example .env
