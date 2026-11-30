@@ -49,13 +49,27 @@
 }
 
 .braille-dot__pin {
-    width: 1.5rem;
-    height: 1.5rem;
+    display: grid;
+    place-items: center;
+    width: 1.65rem;
+    height: 1.65rem;
     border-radius: 50%;
     /* Estado baixo: parece um furo no dispositivo */
     background-color: var(--bg-page);
     box-shadow: inset 0 2px 4px var(--shadow-color), 0 0 0 1px var(--border-subtle);
     transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.braille-dot__num {
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--text-muted);
+    user-select: none;
+}
+
+.braille-dot[aria-pressed="true"] .braille-dot__num {
+    color: #1a1200;
 }
 
 .braille-dot:hover .braille-dot__pin {
