@@ -27,8 +27,7 @@ function Politica() {
 
       <h2>Quem é o responsável pelos dados</h2>
       <p>
-        O LiBraille é um projeto acadêmico, desenvolvido por estudantes do curso de
-        Desenvolvimento Web com Python do Instituto Proa, em São Paulo - SP.
+        O LiBraille é um projeto acadêmico, desenvolvido por estudantes do curso de Desenvolvimento Web com Python do Instituto Proa, em São Paulo - SP.
       </p>
 
       <h2>Dados que coletamos</h2>
