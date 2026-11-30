@@ -69,12 +69,3 @@
 @media (max-width: 768px) {
   .legal-page { line-height: 1.7; }
 }
-
-/* Marcador de pendência: remova todos antes de publicar */
-.legal-todo {
-  padding: 0.05em 0.35em;
-  font-weight: 600;
-  color: #0F172A;
-  background: #fde68a;
-  border-radius: 0.25rem;
-}

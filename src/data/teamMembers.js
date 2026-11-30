@@ -60,7 +60,7 @@ export const members = [
         nome: 'Leticia Vitória',
         cargo: 'Front-End | Vendas',
         foto: leticia,
-        stack: ['React', 'JavaScript', 'Python', 'PostgreSQL'],
+        stack: ['HTML', 'CSS', 'React', 'JavaScript', 'Python', 'PostgreSQL'],
         descricao: 'Atuei no desenvolvimento Front-End e banco de dados, contribuindo para a criação de interfaces modernas e atraentes. Além disso, participei da área de vendas, ajudando a promover o projeto.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/let%C3%ADciavitorias/',
