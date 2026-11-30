@@ -90,6 +90,26 @@
   border-radius: 0.5rem;
 }
 
+/* Tabela dos sinais táteis */
+.manual-table-wrap { overflow-x: auto; margin-top: 1rem; }
+
+.manual-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.manual-table th,
+.manual-table td {
+  padding: 0.85rem 0.75rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.manual-table thead th { color: var(--text-main); }
+.manual-table tbody th { font-weight: 600; color: var(--text-main); }
+.manual-table td { color: var(--text-muted); }
+
 /* Cartões dos botões */
 .manual-buttons {
   display: grid;

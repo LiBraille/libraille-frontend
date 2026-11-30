@@ -1,5 +1,7 @@
 import { useId, useState } from 'react'
 import Reveal from '../Reveal/Reveal'
+import { PRECO_UNITARIO } from '../../data/produto'
+import { formatarReais } from '../../utils/moeda'
 import './faq.css'
 
 const faqs = [
@@ -9,8 +11,8 @@ const faqs = [
   },
   {
     question: 'Como faço a aquisição do dispositivo?',
-    answer: 'Faça o pedido pelo formulário na página do produto. A equipe entra em contato por e-mail com os próximos passos e, depois, você recebe um código para ativar a sua conta.',
-  },
+    answer: `O dispositivo custa ${formatarReais(PRECO_UNITARIO)}. Faça o pedido pelo formulário da página do produto e pague com Pix, boleto ou cartão de crédito. Depois do pagamento, você recebe por e-mail um código para ativar a sua conta.`,
+},
   {
     question: 'Como faço a conversão dos arquivos para o formato braille?',
     answer: 'Com a conta ativada, entre no site, abra o Conversor, escolha um arquivo TXT ou EPUB e aguarde. O livro é transferido ao dispositivo por cabo USB-C, e o site avisa com um som quando terminar.',

@@ -2,14 +2,16 @@ import { useState } from 'react'
 import { FaCheck, FaCartShopping } from 'react-icons/fa6'
 import Reveal from '../Reveal/Reveal'
 import OrderModal from '../OrderModal/OrderModal'
+import { PRECO_UNITARIO, PARCELAS_MAX } from '../../data/produto'
+import { formatarReais } from '../../utils/moeda'
 import './productBuy.css'
 
-// CONFIRMAR com a equipe: esta lista precisa refletir o que realmente acompanha a compra
+// Itens que acompanham a compra
 const INCLUSOS = [
     'Dispositivo LiBraille de leitura tátil',
     'Ativação de conta com acesso ao conversor do site',
     'Leitura de arquivos TXT e EPUB',
-    'Conexão por cabo USB-C para transferência de livros',
+    'Conexão por cabo USB-C (dados e alimentação)',
 ]
 
 export default function ProductBuy() {
@@ -37,13 +39,21 @@ export default function ProductBuy() {
                 </div>
 
                 <div className="buy-aside">
+                    <p className="buy-price">
+                        <strong className="buy-price__value">{formatarReais(PRECO_UNITARIO)}</strong>
+                        <span className="buy-price__label">por dispositivo</span>
+                        <span className="buy-price__methods">
+                            Pix, boleto ou cartão de crédito em até {PARCELAS_MAX}x
+                        </span>
+                    </p>
+
                     <p className="buy-note">
                         Quer ajudar alguém a ler? Você também pode doar um dispositivo.
                     </p>
                     <div className="buy-actions">
                         <button type="button" className="btn btn--primary" onClick={() => setModal('compra')}>
                             <FaCartShopping aria-hidden="true" />
-                            Quero adquirir
+                            Comprar por {formatarReais(PRECO_UNITARIO)}
                         </button>
                         <button type="button" className="buy-link" onClick={() => setModal('doacao')}>
                             Conheça a doação
