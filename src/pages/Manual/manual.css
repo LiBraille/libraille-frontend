@@ -144,15 +144,6 @@
   gap: 1rem;
 }
 
-/* Marcador de pendência: remova todos antes de apresentar */
-.manual-todo {
-  padding: 0.05em 0.35em;
-  font-weight: 600;
-  color: #0F172A;
-  background: #fde68a;
-  border-radius: 0.25rem;
-}
-
 @media (max-width: 480px) {
   .manual-button { flex-direction: column; }
   .manual-footer__actions .btn { width: 100%; max-width: 20rem; }

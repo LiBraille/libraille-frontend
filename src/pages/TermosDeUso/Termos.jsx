@@ -2,12 +2,6 @@ import { Link } from "react-router-dom";
 import { usePageTitle } from "../../hooks/usePageTitle";
 import "../../styles/legal.css";
 
-// Marcador amarelo para o que o grupo ainda precisa confirmar.
-// Antes de publicar de vez, resolva todos e apague este componente.
-const Pendente = ({ children }) => (
-  <span className="legal-todo">[CONFIRMAR: {children}]</span>
-);
-
 function Termos() {
   usePageTitle("Termos de Uso");
 

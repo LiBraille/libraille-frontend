@@ -2,11 +2,6 @@ import { Link } from 'react-router-dom'
 import { usePageTitle } from '../../hooks/usePageTitle'
 import '../../styles/legal.css'
 
-// Marcador amarelo para o que o grupo ainda precisa confirmar.
-const Pendente = ({ children }) => (
-  <span className="legal-todo">[CONFIRMAR: {children}]</span>
-)
-
 function Politica() {
   usePageTitle('Política de Privacidade')
 
