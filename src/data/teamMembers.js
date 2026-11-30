@@ -13,7 +13,7 @@ export const members = [
     cargo: 'Project Owner | Modelagem de Protótipo | Financeiro',
     foto: evandro,
     stack: ['React', 'JavaScript', 'Python'],
-    descricao: 'Responsável por liderar o projeto, definir metas e garantir que a equipe esteja alinhada com os objetivos do projeto. Além disso, atua na modelagem de protótipos e na gestão financeira do projeto.',
+    descricao: 'Atuei como Project Owner, responsável por definir a visão do projeto, priorizar tarefas e garantir que a equipe esteja alinhada com os objetivos. Também fui responsável pela modelagem e funcionamento do dispositivo, bem como pela gestão financeira do projeto, garantindo que os recursos fossem utilizados de forma eficiente.',
     redesSociais:{
             linkedin: 'https://www.linkedin.com/in/evandro-jsilva/',
             github: 'https://github.com/evandroqzn'
@@ -25,7 +25,7 @@ export const members = [
         cargo: 'Scrum Master | Full-Stack',
         foto: lucas,
         stack: ['React', 'C++', 'Python', 'PostgreSQL'],
-        descricao: 'Responsável por facilitar a comunicação entre a equipe, remover obstáculos e garantir que o projeto esteja progredindo de acordo com o planejado. Além disso, atua como desenvolvedor Full-Stack, contribuindo para o desenvolvimento do projeto.',
+        descricao: 'Responsável por facilitar a comunicação entre a equipe, remover obstáculos e garantir que o projeto esteja progredindo de acordo com o planejado. Além disso, atuei como desenvolvedor Full-Stack, contribuindo para o desenvolvimento do projeto.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/lucasmns7/',
             github: 'https://github.com/LucMNS'
@@ -37,7 +37,7 @@ export const members = [
         cargo: 'Front-End | UI/UX Design | Marketing',
         foto: maria,
         stack: ['HTML', 'CSS', 'React', 'JavaScript', 'Python'],
-        descricao: 'Responsável pelo desenvolvimento Front-End, design de interfaces e estratégias de marketing. Além disso, contribui para a criação de experiências de usuário envolventes e eficazes.',
+        descricao: 'Desenvolvedora Front-End com foco em criar interfaces modernas e atraentes. Além disso, atuei na área de UI/UX Design e Marketing, contribuindo para a criação de experiências de usuário envolventes e eficazes.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/mariaeduardalimadasilva/',
             github: 'https://github.com/MariaEduarda907'
@@ -49,7 +49,7 @@ export const members = [
         cargo: 'Front-End | UI/UX Design | Marketing',
         foto: giovanna,
         stack: ['HTML', 'CSS', 'React', 'JavaScript', 'Python'],
-        descricao: 'Responsável pelo desenvolvimento Front-End, design de interfaces e estratégias de marketing. Além disso, contribui para a criação de experiências de usuário envolventes e eficazes.',
+        descricao: 'Desenvolvedora Front-End, ui/ux designer e responsável pelo marketing do projeto. Contribui para a criação de interfaces modernas e atraentes, além de desenvolver estratégias de marketing para promover o projeto.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/giovannamacedo8/',
             github: 'https://github.com/giimacedo'
@@ -60,8 +60,8 @@ export const members = [
         nome: 'Leticia Vitória',
         cargo: 'Front-End | Vendas',
         foto: leticia,
-        stack: ['React', 'JavaScript', 'Python', 'MySQL'],
-        descricao: 'Desenvolvedora Front-End com foco em criar interfaces modernas e atraentes. Além disso, atua na área de vendas, contribuindo para o crescimento do projeto.',
+        stack: ['React', 'JavaScript', 'Python', 'PostgreSQL'],
+        descricao: 'Atuei no desenvolvimento Front-End e banco de dados, contribuindo para a criação de interfaces modernas e atraentes. Além disso, participei da área de vendas, ajudando a promover o projeto.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/let%C3%ADciavitorias/',
             github: 'https://github.com/leticiavsdev'
