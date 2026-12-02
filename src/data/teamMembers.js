@@ -70,10 +70,10 @@ export const members = [
     {
         id: 6,
         nome: 'Victor Leonardo',
-        cargo: 'Back-End | IA',
+        cargo: 'Full-Stack | IA',
         foto: victor,
         stack: ['HTML', 'CSS', 'React', 'JavaScript', 'Python'],
-        descricao: 'Desenvolvedor Back-End com foco em criar soluções escaláveis e eficientes. Além disso, atua na área de Inteligência Artificial, contribuindo para o desenvolvimento de funcionalidades no projeto.',
+        descricao: 'Desenvolvedor Full-Stack, focado em criar soluções escaláveis e eficientes. Também atua na área de Inteligência Artificial, contribuindo para o desenvolvimento de funcionalidades e apoiando o marketing do projeto.',
         redesSociais:{
             linkedin: 'https://www.linkedin.com/in/victorleonardoz/',
             github: 'https://github.com/victorcaito'
